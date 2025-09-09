@@ -17,6 +17,36 @@ class MyApp extends StatefulWidget {
 }
 
 class MyAppState extends State<MyApp> {
+  
+  String? name;
+  String? nim;
+  String? alamat;
+  String? semester;
+
+  void getStudentName(String value) {
+    setState(() {
+      name = value;
+    });
+  }
+
+  void getStudentNim(String value) {
+    setState(() {
+      nim = value;
+    });
+  }
+
+  void getStudentAlamat(String value) {
+    setState(() {
+      alamat = value;
+    });
+  }
+
+  void getStudentSemester(String value) {
+    setState(() {
+      semester = value;
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -26,7 +56,12 @@ class MyAppState extends State<MyApp> {
       body:  Column(
         children: <Widget> [
           Padding(
-            padding: const EdgeInsets.all(16.0),
+            padding: const EdgeInsets.only(
+              top: 12.0,
+              bottom: 8.0,
+              left: 14.0,
+              right: 14.0,
+            ),
             child: TextFormField(
               decoration: InputDecoration(
                 labelText: 'Name',
@@ -36,10 +71,18 @@ class MyAppState extends State<MyApp> {
                   borderSide: BorderSide(color: const Color.fromARGB(255, 122, 122, 122), width: 0.6),),
                 focusedBorder: OutlineInputBorder(
                   borderSide: BorderSide(color: Colors.blue, width: 2.0))),
+              onChanged: (String name){
+                getStudentName(name);
+              },
             ),
           ),
           Padding(
-            padding: const EdgeInsets.all(16.0),
+            padding: const EdgeInsets.only(
+              top: 12.0,
+              bottom: 8.0,
+              left: 14.0,
+              right: 14.0,
+            ),
             child: TextFormField(
               decoration: InputDecoration(
                 labelText: 'NIM',
@@ -49,10 +92,18 @@ class MyAppState extends State<MyApp> {
                   borderSide: BorderSide(color: const Color.fromARGB(255, 122, 122, 122), width: 0.6),),
                 focusedBorder: OutlineInputBorder(
                   borderSide: BorderSide(color: Colors.blue, width: 2.0))),
+              onChanged: (String nim) {
+                getStudentNim(nim);
+              },
             ),
           ),
           Padding(
-            padding: const EdgeInsets.all(16.0),
+            padding: const EdgeInsets.only(
+              top: 12.0,
+              bottom: 8.0,
+              left: 14.0,
+              right: 14.0,
+            ),
             child: TextFormField(
               decoration: InputDecoration(
                 labelText: 'Alamat',
@@ -62,6 +113,30 @@ class MyAppState extends State<MyApp> {
                   borderSide: BorderSide(color: const Color.fromARGB(255, 122, 122, 122), width: 0.6),),
                 focusedBorder: OutlineInputBorder(
                   borderSide: BorderSide(color: Colors.blue, width: 2.0))),
+              onChanged: (String alamat){
+                getStudentAlamat(alamat);
+              },
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.only(
+              top: 12.0,
+              bottom: 8.0,
+              left: 14.0,
+              right: 14.0,
+            ),
+            child: TextFormField(
+              decoration: InputDecoration(
+                labelText: 'Semester',
+                hintText: 'Masukkan Semester Anda',
+                fillColor: Colors.white,
+                enabledBorder: UnderlineInputBorder(
+                  borderSide: BorderSide(color: const Color.fromARGB(255, 122, 122, 122), width: 0.6),),
+                focusedBorder: OutlineInputBorder(
+                  borderSide: BorderSide(color: Colors.blue, width: 2.0))),
+              onChanged: (String semester){
+                getStudentSemester(semester);
+              },
             ),
           )
         ]
