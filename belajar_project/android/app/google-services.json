@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "421295892567",
+    "firebase_url": "https://myfirstflutterproject-90473-default-rtdb.firebaseio.com",
+    "project_id": "myfirstflutterproject-90473",
+    "storage_bucket": "myfirstflutterproject-90473.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421295892567:android:d4ad04e52746e52c675b12",
+        "android_client_info": {
+          "package_name": "com.example.belajar_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzxV6wTVJTye6zQYZ8eZEfLjb3hYGwMJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
